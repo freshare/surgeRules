@@ -12,6 +12,10 @@ socks-port = 6153
 tun-excluded-routes = %APPEND% 192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, 100.64.0.0/10
 
 [Rule]
+# === SayAll 禁止联网，UU 远程直连 ===
+PROCESS-NAME,/Applications/SayAll.app/,REJECT
+PROCESS-NAME,/Applications/UURemote.app/,DIRECT
+
 # === OpenClaw Forward Proxy 安全限制 ===
 # 仅针对进入 Surge HTTP Proxy :6152 的请求
 # 禁止代理访问本机 IPv4 Loopback，满足 OpenClaw proxy validate 安全检查
