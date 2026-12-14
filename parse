@@ -12,8 +12,7 @@ socks-port = 6153
 tun-excluded-routes = %APPEND% 192.168.0.0/16, 10.0.0.0/8, 172.16.0.0/12, 100.64.0.0/10
 
 [Rule]
-# === SayAll 禁止联网，UU 远程直连 ===
-PROCESS-NAME,/Applications/SayAll.app/,REJECT
+# === UU 远程直连 ===
 PROCESS-NAME,/Applications/UURemote.app/,DIRECT
 
 # === OpenClaw Forward Proxy 安全限制 ===
